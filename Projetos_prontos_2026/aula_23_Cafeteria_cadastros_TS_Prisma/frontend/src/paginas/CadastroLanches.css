@@ -1,0 +1,67 @@
+.lanches-container {
+  width: 80%;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.lanches-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: 0 auto 30px auto;
+}
+
+.lanches-form input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.lanches-form button {
+  padding: 8px 20px;
+  background-color: #2c7;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  width: fit-content;
+  margin: 0 auto;
+  border-radius: 5px;
+}
+
+.lanches-form button:hover {
+  background-color: #1a5;
+}
+
+.lanches-tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lanches-tabela th,
+.lanches-tabela td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.lanches-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.lanches-tabela button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #2c7;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.lanches-tabela button:hover {
+  background-color: #1a5;
+}

@@ -1,0 +1,130 @@
+/* ------- ÁREA PRINCIPAL ------- */
+
+.cadastro-geral {
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  z-index: 10;   /* 🔥 deixa tudo clicável */
+  margin-top: 20px; /* evita que o header cubra */
+}
+
+.cadastro-geral h2 {
+  margin-left: 10px;
+  text-align: left;
+}
+
+/* ------- LISTA DE OPÇÕES ------- */
+
+.lista-opcoes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  position: relative;
+  z-index: 20; /* 🔥 garante clique */
+}
+
+.item-linha a {
+  font-size: 18px;
+  color: #3a2a2a;
+  position: relative;
+  z-index: 30; /* 🔥 link sempre por cima */
+  cursor: pointer;
+}
+
+/* ------- BOTÃO PESQUISAR ------- */
+
+.btn-pesquisar {
+  background-color: #4b3b47;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  z-index: 10; /* 🔥 fica abaixo do link */
+}
+
+.btn-pesquisar:hover {
+  opacity: 0.8;
+}
+
+/* ------- ÁREA DE PESQUISA ------- */
+
+.area-pesquisa {
+  margin-top: 20px;
+  position: relative;
+  z-index: 5;     /* 🔥 não cobre links */
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+
+  /* Correção temporária para garantir que não cobre nada */
+  pointer-events: auto;
+}
+
+.input-pesquisa {
+  width: 280px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.resultados-container {
+  margin-top: 10px;
+}
+
+.resultado-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ------- FORÇAR CADASTROS A APARECEREM ------- */
+
+.container {
+  position: relative !important;
+  z-index: 200 !important;  /* 🔥 garante que CadastroMenu aparece */
+  overflow: visible !important;
+}
+
+/* ------- CORREÇÃO PARA EVITAR BLOQUEIO DO HEADER ------- */
+
+header {
+  position: relative !important;
+  z-index: 300 !important;
+  pointer-events: auto !important;
+}
+
+body {
+  margin-top: 60px !important; /* afasta conteúdo do header */
+}
+.resultados-container {
+  margin-top: 10px;
+  max-height: 200px;       /* impede ocupar a tela inteira */
+  overflow-y: auto;        /* cria scroll quando necessário */
+  background: white;       /* evita manchas */
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  padding: 5px;
+}
+
+.resultados-container:empty {
+  display: none;           /* some quando não tem resultado */
+}
+
+.resultado-item {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  background: white;
+}
+
+.resultado-item:last-child {
+  border-bottom: none;
+}

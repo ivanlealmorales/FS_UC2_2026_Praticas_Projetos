@@ -1,0 +1,84 @@
+body{
+
+    /* Define a cor de fundo */
+    background-color:#F5F0E8;
+
+    /* Remove margens automáticas */
+    margin:0;
+
+    /* Define fonte geral */
+    font-family:Arial,sans-serif;
+}
+
+.titulo{
+
+    /* Cor de fundo */
+    background-color:#6F4E37;
+
+    /* Cor da fonte */
+    color:white;
+
+    /* Centraliza texto */
+    text-align:center;
+
+    /* Espaçamento interno */
+    padding:20px;
+}
+
+.apresentacao{
+
+    /* Coloca imagem e texto lado a lado */
+    display:flex;
+
+    /* Centraliza elementos verticalmente */
+    align-items:center;
+
+    /* Espaço entre imagem e texto */
+    gap:30px;
+
+    /* Espaço externo */
+    margin:30px;
+}
+
+/* Área do texto */
+.texto{
+
+    /* Ocupa espaço restante */
+    flex:1;
+}
+
+
+/* Título interno */
+.texto h2{
+
+    /* Define cor marrom */
+    color:#6F4E37;
+}
+
+
+/* Parágrafo */
+.texto p{
+
+    /* Justifica texto */
+    text-align:justify;
+
+    /* Tamanho da fonte */
+    font-size:18px;
+
+    /* Espaçamento entre linhas */
+    line-height:1.5;
+}
+
+
+/* Imagem */
+.apresentacao img{
+
+    /* Largura fixa */
+    width:300px;
+
+    /* Mantém proporção */
+    height:auto;
+
+    /* Arredonda bordas */
+    border-radius:10px;
+}

@@ -1,0 +1,64 @@
+/* ---------- CONFIGURAÇÃO GERAL DA PÁGINA ---------- */
+.menu-page { /* Define o container principal da página */
+  padding: 60px 20px; /* Cria espaço acima e abaixo do conteúdo */
+  margin: 0 auto; /* Centraliza o conteúdo horizontalmente */
+  max-width: 1200px; /* Limita a largura máxima da área central */
+  text-align: center; /* Centraliza o texto dentro do container */
+}
+
+/* ---------- TÍTULO PRINCIPAL ---------- */
+.menu-titulo { /* Estiliza o título “Nosso Cardápio” */
+  font-size: 2em; /* Aumenta o tamanho da fonte */
+  color: #4b2e1f; /* Define a cor marrom do texto */
+  margin-bottom: 40px; /* Cria espaço entre o título e os produtos */
+}
+
+/* ---------- GRADE DOS PRODUTOS ---------- */
+.produtos-grid { /* Cria uma grade para organizar os produtos */
+  display: grid; /* Ativa o layout em grade */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Ajusta o número de colunas automaticamente, com largura mínima de 220px */
+  gap: 30px; /* Cria espaço entre os itens da grade */
+}
+
+/* ---------- ESTILO DE CADA PRODUTO ---------- */
+.produto-item { /* Define o estilo dos “cards” de produto */
+  background-color: #f6f3ef; /* Define o fundo em tom claro */
+  border-radius: 12px; /* Arredonda os cantos do card */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adiciona sombra suave */
+  padding: 20px; /* Cria espaço interno no card */
+  transition: transform 0.25s ease, box-shadow 0.25s ease; /* Suaviza a animação do hover */
+}
+
+.produto-item:hover { /* Define o efeito quando o mouse passa sobre o card */
+  transform: scale(1.04); /* Aumenta levemente o tamanho do card */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Deixa a sombra mais intensa */
+}
+
+/* ---------- IMAGEM DO PRODUTO ---------- */
+.produto-item img { /* Controla o tamanho e aparência da imagem */
+  width: 100%; /* A imagem ocupa toda a largura do card */
+  height: 180px; /* Define uma altura fixa */
+  object-fit: cover; /* Corta a imagem proporcionalmente sem distorcer */
+  border-radius: 10px; /* Arredonda os cantos da imagem */
+}
+
+/* ---------- NOME DO PRODUTO ---------- */
+.produto-nome { /* Estilo do título do produto */
+  color: #6b3e26; /* Cor marrom mais escura */
+  margin-top: 15px; /* Espaço entre a imagem e o nome */
+  font-size: 1.1rem; /* Define o tamanho da fonte */
+}
+
+/* ---------- DESCRIÇÃO DO PRODUTO ---------- */
+.produto-item p { /* Estiliza o texto da descrição */
+  color: #333; /* Define a cor cinza escura */
+  font-size: 0.9rem; /* Reduz levemente o tamanho da fonte */
+  margin-top: 5px; /* Espaço entre o nome e a descrição */
+  line-height: 1.4; /* Aumenta o espaçamento entre linhas */
+}
+
+/* ---------- ESPAÇAMENTO GERAL ENTRE HEADER E FOOTER ---------- */
+header, footer { /* Aplica espaçamento no topo e rodapé */
+  margin: 20px 0; /* Cria espaço acima e abaixo desses elementos */
+}
+

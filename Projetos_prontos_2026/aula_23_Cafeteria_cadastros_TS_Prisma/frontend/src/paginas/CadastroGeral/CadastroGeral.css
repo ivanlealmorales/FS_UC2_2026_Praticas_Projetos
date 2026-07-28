@@ -1,0 +1,69 @@
+/* ================================
+   CONTAINER PRINCIPAL
+================================ */
+.cadastro-geral {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.cadastro-geral h2 {
+  font-size: 32px;
+  color: #4b2e2e;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* ================================
+   LISTA DE CARDS
+================================ */
+.lista-opcoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+/* CARD */
+.lista-opcoes li {
+  background: #f7f0eb;
+  border: 1px solid #dec9b7;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.lista-opcoes li:hover {
+  background: #f1e4db;
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.12);
+}
+
+/* LINKS */
+.lista-opcoes a {
+  font-size: 20px;
+  font-weight: 600;
+  color: #6b3e26;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+}
+
+.lista-opcoes a:hover {
+  color: #3a1f14;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+  .cadastro-geral h2 {
+    font-size: 26px;
+  }
+
+  .lista-opcoes {
+    grid-template-columns: 1fr;
+  }
+}

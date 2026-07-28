@@ -1,0 +1,2 @@
+para listar arquivos da pasta no terminal
+

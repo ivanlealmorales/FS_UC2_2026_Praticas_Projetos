@@ -1,0 +1,42 @@
+.header {
+  background-color: #6b4f4f; /* cor de fundo do header (tom café) */
+  padding: 15px 0;           /* espaçamento vertical: 15px em cima e embaixo */
+  color: white;              /* cor base do texto dentro do header */
+  text-align: center;        /* centraliza conteúdo (logo e nav) */
+  /* Observação: esta classe é aplicada em <header className="header"> no componente */
+}
+
+.logo {
+  margin: 0 0 0px 0; /* remove margem superior e adiciona 10px abaixo do título */
+  font-size: 1.8rem;  /* tamanho da fonte do título */
+  /* Observação: corresponde ao <h1 className="logo"> — herda a cor branca do .header */
+}
+
+.nav {
+  display: flex;            /* organiza os links em linha (flex container) */
+  justify-content: center;  /* centraliza os itens filhos horizontalmente */
+  gap: 20px;                /* espaço fixo entre cada link (20px) */
+  /* Observação: <nav className="nav"> contém os <Link className="nav-link"> */
+}
+
+.nav-link {
+  color: white;               /* cor do texto do link */
+  text-decoration: none;      /* remove sublinhado padrão de links */
+  font-weight: bold;          /* texto em negrito para destaque */
+  transition: color 0.3s;     /* suaviza a mudança de cor no hover/active */
+  /* Observação: cada <Link> recebe esta classe; a cor vem de aqui a menos que overriden */
+}
+
+.nav-link:hover {
+  color: #ffd166; /* cor exibida quando o cursor passa sobre o link (efeito hover) */
+  /* Observação: a transição definida em .nav-link faz esta troca ficar suave */
+}
+
+/* A classe "active" é adicionada dinamicamente pelo componente quando
+   location.pathname === item.path — isto marca o link da página atual */
+.nav-link.active {
+  color: #ffd166;                 /* mesma cor do hover para indicar o link ativo */
+  border-bottom: 2px solid #ffd166; /* linha de 2px abaixo do link para destaque */
+  padding-bottom: 3px;            /* espaço entre o texto e a borda inferior */
+  /* Observação: como adiciona borda, o padding evita que o texto fique colado */
+}

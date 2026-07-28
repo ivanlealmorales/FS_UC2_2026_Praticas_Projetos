@@ -1,0 +1,151 @@
+/* =============================
+   CONTAINER PRINCIPAL
+============================= */
+.cadastro-produtos {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.cadastro-produtos h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* =============================
+   FORMULÁRIO
+============================= */
+
+.form-produto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px 20px;
+  margin-bottom: 35px;
+}
+
+.form-produto input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f8f9fb;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.form-produto input:focus {
+  outline: none;
+  border-color: #3f8cff;
+  background: #ffffff;
+  box-shadow: 0 0 5px rgba(63, 140, 255, 0.5);
+}
+
+.form-produto button {
+  grid-column: span 3;
+  padding: 14px;
+  background: #3f8cff;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.form-produto button:hover {
+  background: #1f6be0;
+}
+
+/* =============================
+   TABELA
+============================= */
+
+.tabela-produtos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.tabela-produtos thead {
+  background: #3f8cff;
+  color: white;
+}
+
+.tabela-produtos th,
+.tabela-produtos td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.tabela-produtos tr:nth-child(even) {
+  background: #f3f6fb;
+}
+
+/* MINIATURA DA IMAGEM */
+.miniatura {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* =============================
+   BOTÕES DA TABELA
+============================= */
+
+.tabela-produtos button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 6px;
+  transition: 0.2s;
+}
+
+.tabela-produtos button:first-child {
+  background: #f0a000;
+  color: #fff;
+}
+
+.tabela-produtos button:first-child:hover {
+  background: #c88400;
+}
+
+.tabela-produtos button:last-child {
+  background: #ff5252;
+  color: white;
+}
+
+.tabela-produtos button:last-child:hover {
+  background: #d64141;
+}
+
+/* =============================
+   RESPONSIVIDADE
+============================= */
+
+@media (max-width: 900px) {
+  .form-produto {
+    grid-template-columns: 1fr;
+  }
+
+  .form-produto button {
+    grid-column: span 1;
+  }
+
+  .miniatura {
+    width: 40px;
+    height: 40px;
+  }
+}

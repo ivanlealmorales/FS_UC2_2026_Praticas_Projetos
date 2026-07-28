@@ -1,0 +1,92 @@
+body{
+
+    font-family:Arial, sans-serif;
+    background-color:#dfe4e8;
+    padding:20px;
+
+}
+
+
+h1{
+
+    text-align:center;
+    color:#004d66;
+    margin-bottom:40px;
+
+}
+
+
+/* Destaque apenas na palavra Bauru */
+
+.destaque{
+
+    font-size:60px;
+    background-color:#f4c542;
+    padding:10px 20px;
+    border-radius:10px;
+
+}
+
+
+/* Parque Vitória Régia */
+
+.parque-vitoria{
+
+    display:flex;
+    gap:20px;
+    align-items:center;
+    margin-bottom:40px;
+
+}
+
+.parque-vitoria img{
+
+    width:400px;
+    border-radius:10px;
+
+}
+
+
+/* Blocos imagem e texto */
+
+.texto-imagem,
+.imagem-texto{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:40px;
+
+}
+
+
+.texto-imagem img,
+.imagem-texto img{
+
+    width:300px;
+    border-radius:10px;
+
+}
+
+
+/* Caixa de texto */
+
+.caixa-texto{
+
+    flex:1;
+    background-color:white;
+    border-radius:10px;
+    padding:20px;
+
+    box-shadow:
+    2px 2px 8px
+    rgba(0,0,0,0.3);
+
+}
+
+
+h2{
+
+    color:#005b7f;
+
+}

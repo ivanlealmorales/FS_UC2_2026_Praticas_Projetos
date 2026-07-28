@@ -1,0 +1,78 @@
+/* CONTAINER PRINCIPAL */
+.menu-container {
+  width: 80%;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+/* FORMULÁRIO CENTRALIZADO */
+.menu-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;               /* deixa o formulário mais compacto */
+  margin-left: auto;
+  margin-right: auto;         /* centraliza o bloco inteiro */
+  margin-bottom: 30px;
+}
+
+/* CAMPOS DE TEXTO */
+.menu-form input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+/* BOTÃO CADASTRAR / ATUALIZAR */
+.menu-form button {
+  padding: 8px 20px;          /* botão menor */
+  background-color: #2c7;     /* verde suave */
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  width: fit-content;         /* botão fica só um pouco maior que o texto */
+  margin: 0 auto;             /* centraliza o botão */
+  border-radius: 5px;         /* visual mais moderno */
+}
+
+.menu-form button:hover {
+  background-color: #1a5;     /* efeito hover */
+}
+
+/* TABELA DE LISTAGEM */
+.menu-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.menu-tabela th,
+.menu-tabela td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+/* IMAGEM NA TABELA */
+.menu-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* BOTÕES DA TABELA */
+.menu-tabela button {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #2c7;
+  color: white;
+  border-radius: 5px;
+}
+
+.menu-tabela button:hover {
+  background-color: #1a5;
+}

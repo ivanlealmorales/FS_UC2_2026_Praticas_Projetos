@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Menu {
+  id        Int    @id @default(autoincrement())
+  nome      String
+  descricao String
+  imagem    String
+}
+
+model Lanche {
+  id        Int    @id @default(autoincrement())
+  nome      String
+  descricao String
+  imagem    String
+}
+
+model Suco {
+  id        Int    @id @default(autoincrement())
+  nome      String
+  descricao String
+  imagem    String
+}
+
+model Cliente {
+  id             Int      @id @default(autoincrement())
+  nome           String
+  cpf            String   @unique
+  datanascimento DateTime
+}
