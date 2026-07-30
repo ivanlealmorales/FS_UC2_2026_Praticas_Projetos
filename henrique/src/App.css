@@ -6,20 +6,26 @@
   box-sizing: border-box;
 }
 
+.logo {
+    width: 200px;
+    height: auto;
+    margin: 0 auto; 
+}
+
 .menu {
     display: flex;
     justify-content: center;
     gap: 50px;
-
-    padding: 15px 0;
-    background-color: white;
-    border-bottom: 2px solid #e0e0e0;
+    font-family: 'Centaur';
+    padding: 15 px 0;
+    background-color: rgb(248, 246, 246);
+    border-bottom: 2px solid #ccbfbf;
     margin-bottom: 30px;
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(to bottom right, #ffe5b4, #ffd1dc);
+  font-family: 'Centaur';
+  background: linear-gradient(to bottom right, #e0ebec, #098a91);
   min-height: 100vh;
 }
 
@@ -30,10 +36,10 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  background-color: #cc5803;
+  background-color: #90d5df;
   padding: 20px 0;
   color: white;
-  font-size: 1.8rem;
+  font-size: .8rem;
   font-weight: bold;
   text-align: center;
   z-index: 1000;

@@ -7,10 +7,11 @@ function Produtos() {
     <main className="content">
       <div className="produtos-container">
 
-        <div className="produto-card">
+      */  <div className="produto-card">
           <img src={teclado} alt="Teclado Mecânico RGB" />
           <h2>Teclado Mecânico RGB</h2>
         </div>
+      /*
 
         <div className="produto-card">
           <img src={mouse} alt="Mouse Gamer 7200 DPI" />

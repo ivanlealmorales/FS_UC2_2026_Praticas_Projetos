@@ -1,19 +1,19 @@
 import { useState, useEffect } from "react";
 import "../assets/css/Carrossel.css";
- 
+
 /* ===========================================================
 IMPORTAÇÃO DAS IMAGENS
 Para adicionar novas imagens:
 1) Coloque a imagem na pasta assets/imagens
 2) Faça um novo import
 =========================================================== */
- 
+
 import img01 from "../assets/imagens/img01.png";
 import img02 from "../assets/imagens/img02.png";
 import img03 from "../assets/imagens/img03.png";
 import img04 from "../assets/imagens/img04.png";
 import img05 from "../assets/imagens/img05.png";
- 
+
 export default function Carrosel() {
     /* ===========================================================
 VETOR DE SLIDES
@@ -60,16 +60,16 @@ Não existe limite de slides.
             descricao:
                 "A beleza das florestas e a tranquilidade da natureza em um só lugar.",
             botao: "Entrar"
- 
+
         }
     ];
- 
+
     /* ===========================================================
 ESTADO
 Guarda qual slide está sendo exibido.
 =========================================================== */
     const [slideAtual, setSlideAtual] = useState(0);
- 
+
     /* ===========================================================
     TROCA AUTOMÁTICA
     5000 = 5 segundos
@@ -83,7 +83,7 @@ Guarda qual slide está sendo exibido.
             proximoSlide();
         }, 5000);
         return () => clearInterval(intervalo);
- 
+
     }, [slideAtual]);
     /* ===========================================================
     AVANÇAR
@@ -95,11 +95,11 @@ Guarda qual slide está sendo exibido.
                 : anterior + 1
         );
     }
- 
+
     /* ===========================================================
     VOLTAR
     =========================================================== */
- 
+
     function slideAnterior() {
         setSlideAtual((anterior) =>
             anterior === 0
@@ -144,11 +144,11 @@ Guarda qual slide está sendo exibido.
                     className="seta direita"
                     onClick={proximoSlide}
                 >
- 
+
                     ❯
                 </button>
             </div>
- 
+
             {/* ======================= TEXTO ====================== */}
             <div className="texto">
                 <h2>{slides[slideAtual].titulo}</h2>
@@ -171,13 +171,13 @@ Guarda qual slide está sendo exibido.
                     />
                 ))}
             </div>
- 
- 
- 
+
+
+
             {/* ======================================================
 ÁREA DIDÁTICA
 ======================================================= */}
- 
+
             <div
                 style={{
                     marginTop: "30px",
@@ -275,6 +275,6 @@ Guarda qual slide está sendo exibido.
             </div>
         </div >
     );
- 
- 
+
+
 }

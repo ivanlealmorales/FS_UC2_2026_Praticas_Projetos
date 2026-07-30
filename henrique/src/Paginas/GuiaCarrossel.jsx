@@ -9,7 +9,10 @@
 *
 ***********************************************************************/
 import "../assets/css/Carrossel.css";
-export default function GuiaCarrossel() {
+
+  
+function GuiaCarrossel() {
+   
     return (
         <section className="guia">
             <h1>Guia Rápido de Personalização</h1>
@@ -114,3 +117,5 @@ export default function GuiaCarrossel() {
         </section>
     );
 }
+
+export default GuiaCarrossel;
