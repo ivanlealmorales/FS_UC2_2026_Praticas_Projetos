@@ -1,0 +1,325 @@
+/* =========================================
+   CONFIGURAÇÃO GERAL
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 40px auto;
+
+  padding: 20px;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   TÍTULO
+========================================= */
+
+h1 {
+  margin-bottom: 30px;
+
+  font-size: 40px;
+}
+
+
+/* =========================================
+   CARROSSEL
+========================================= */
+
+.carrossel {
+  width: 400px;
+  max-width: 100%;
+  height: 225px;
+
+  margin: 0 auto;
+
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+
+  background-color: white;
+}
+
+.carrossel img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+/* =========================================
+   BOTÕES DO CARROSSEL
+========================================= */
+
+.botao {
+  position: absolute;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 55px;
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  font-size: 30px;
+
+  color: white;
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  z-index: 2;
+}
+
+
+.anterior {
+  left: 20px;
+}
+
+
+.proximo {
+  right: 20px;
+}
+
+
+.botao:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+
+/* =========================================
+   INDICADORES DO CARROSSEL
+========================================= */
+
+.indicadores {
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  display: flex;
+
+  gap: 10px;
+
+  z-index: 2;
+}
+
+
+.indicador {
+  width: 14px;
+  height: 14px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  background-color: white;
+
+  opacity: 0.5;
+}
+
+
+.indicador.ativo {
+  opacity: 1;
+
+  transform: scale(1.2);
+}
+
+
+/* =========================================
+   TEXTO ABAIXO DO CARROSSEL
+========================================= */
+
+.texto-inferior {
+  margin-top: 30px;
+
+  font-size: 22px;
+}
+
+
+/* =========================================
+   SEM IMAGENS
+========================================= */
+
+.sem-imagens {
+  font-size: 20px;
+
+  padding: 50px;
+}
+
+
+/* =========================================
+   ÁREA DE ESCOLHA DE IMAGENS
+========================================= */
+
+.area-escolha {
+  margin-top: 60px;
+
+  padding-top: 30px;
+
+  border-top: 2px solid #cccccc;
+}
+
+
+.area-escolha h2 {
+  margin-bottom: 30px;
+
+  font-size: 30px;
+}
+
+
+/* =========================================
+   IMAGEM ESCOLHIDA
+========================================= */
+
+.imagem-escolhida {
+  margin-bottom: 30px;
+}
+
+
+.imagem-escolhida img {
+  width: 700px;
+  max-width: 100%;
+
+  height: 400px;
+
+  object-fit: cover;
+
+  display: block;
+
+  margin: 0 auto;
+
+  border-radius: 10px;
+}
+
+
+.imagem-escolhida h3 {
+  margin-top: 15px;
+}
+
+
+/* =========================================
+   MINIATURAS
+========================================= */
+
+.miniaturas {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+
+.miniaturas img {
+  width: 160px;
+  height: 100px;
+
+  object-fit: cover;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  transition: transform 0.3s;
+}
+
+
+.miniaturas img:hover {
+  transform: scale(1.08);
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 10px;
+  }
+
+
+  h1 {
+    font-size: 28px;
+  }
+
+
+  .carrossel {
+    width: 100%;
+
+    height: 300px;
+  }
+
+
+  .botao {
+    width: 45px;
+    height: 45px;
+
+    font-size: 25px;
+  }
+
+
+  .anterior {
+    left: 10px;
+  }
+
+
+  .proximo {
+    right: 10px;
+  }
+
+
+  .texto-inferior {
+    font-size: 18px;
+  }
+
+
+  .imagem-escolhida img {
+    height: 250px;
+  }
+
+
+  .miniaturas img {
+    width: 120px;
+    height: 80px;
+  }
+
+}
